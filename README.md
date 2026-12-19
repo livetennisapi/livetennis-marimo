@@ -43,7 +43,7 @@ and `requests` yourself.
 2. Either set it in your environment before starting marimo:
 
    ```bash
-   export LIVETENNIS_API_KEY=ltapi_...
+   export LIVETENNIS_API_KEY=twjp_...
    ```
 
    or paste it into the API-key field at the top of the notebook.
